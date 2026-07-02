@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Music World</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+        }
+
+        .menu{
+            text-align:right;
+        }
+
+        .menu a{
+            text-decoration:none;
+            color:rgb(13, 12, 12);
+            margin-left:20px;
+            font-size:18px;
+            font-weight:bold;
+        }
+
+        .menu a:hover{
+            color:blue;
+        }
+
+        img{
+            border-radius:10px;
+        }
+
+        table{
+            width:100%;
+        }
+
+        .movies td{
+            text-align:center;
+            padding:15px;
+        }
+
+        .movies img:hover{
+            transform:scale(1.05);
+            transition:0.3s;
+        }
+
+        .circle-container{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:40px;
+            margin-top:20px;
+        }
+
+        .circle-song{
+            text-align:center;
+            width:150px;
+        }
+
+        .circle-song img{
+            width:140px;
+            height:140px;
+            border-radius:50%;
+            cursor:pointer;
+            transition:0.3s;
+            border:4px solid #ddd;
+        }
+
+        .circle-song img:hover{
+            transform:scale(1.1);
+            border-color:blue;
+        }
+
+    </style>
+</head>
+
+<body bgcolor="orange">
+
+<center>
+<h1>🎧🎶 MUSIC WORLD 🎶🎧</h1>
+</center>
+
+<hr>
+
+<marquee direction="left">
+<font color="red" size="5">
+🎵 Welcome to Music World – Where Every Beat Tells a Story! 🎵
+</font>
+</marquee>
+
+<hr>
+
+<table>
+<tr>
+
+<td>
+<form>
+<input type="search" placeholder="🕵️ Search songs..." size="50">
+<input type="submit" value="Search" style="background:blue;color:white;">
+</form>
+</td>
+
+<td class="menu">
+<!-- ONLY NAVIGATION FIXED -->
+<a href="index.html">🏠 Home</a>
+<a href="index.html#trending">🔥 Trending Songs</a>
+<a href="index.html#newsongs">🎵 New Songs</a>
+<a href="index.html#playlist">🎧 Top Playlists</a>
+<a href="index.html#login">👤 Login</a>
+</td>
+
+</tr>
+</table>
+
+<hr>
+
+<!-- HOME -->
+<h2 id="home">🏠 HOME</h2>
+
+<table class="movies">
+<tr>
+
+<td>
+<a href="pushpa.html">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWSZxL3MO9NZZp8svnjJMiyhWKuD4SCQh_o6xRZpKcaQ&s=10"
+width="170" height="230">
+</a>
+<br><b>Pushpa 2</b>
+</td>
+
+<td>
+<a href="devara.html">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrhxMOgNuakvCiyEgIV0FE8QNSFetWJH0_9nOZTND-fA&s=10"
+width="170" height="230">
+</a>
+<br><b>Devara</b>
+</td>
+
+<td>
+<a href="salaar.html">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8nppO6Xpd4CZfgEyZKxMDXbZSReLTxl5_w13jYB6xew&s=10"
+width="170" height="230">
+</a>
+<br><b>Salaar</b>
+</td>
+
+<td>
+<a href="kalki.html">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6U3dQ1TjU-FB5XZo-4hW49CzRTuoqva6Ulid4s5Tp9w&s=10"
+width="170" height="230">
+</a>
+<br><b>Kalki</b>
+</td>
+
+<td>
+<a href="rrr.html">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbGaYqEhWAmVbwuuKP8nVk2jprJECUmfoHKczielI4lw&s=10"
+width="170" height="230">
+</a>
+<br><b>RRR</b>
+</td>
+
+</tr>
+</table>
+
+<hr>
+
+<!-- 🔥 TRENDING SONGS (YOUR AUDIO RESTORED) -->
+<h2 id="trending">🔥 TRENDING SONGS</h2>
+
+<div class="circle-container">
+
+<div class="circle-song">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3jt2v_VaQ_Ie_ai9773mp7IIWB1kWlX8BMwi2ThOsvQ&s=10"
+onclick="playSong('chuttamalle')">
+<br><b>Chuttamalle</b>
+</div>
+
+<div class="circle-song">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-mB5-RmQPC__UQ6BalH3C3Nwyxm0x9ifiAtsXPoUGRQ&s=10"
+onclick="playSong('chikiri')">
+<br><b>Chikiri Chikiri</b>
+</div>
+
+<div class="circle-song">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf2HqhICF84jEaqTYxucyNK0F1ERLS3jm-TN2ypnGV7A&s=10"
+onclick="playSong('thassadiya')">
+<br><b>Thassadiya</b>
+</div>
+
+<div class="circle-song">
+<img src="https://pbs.twimg.com/media/GeDlnH3b0AAtSlq.jpg"
+onclick="playSong('gango')">
+<br><b>Gango Renuka</b>
+</div>
+
+<div class="circle-song">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIPg3lj7P3ygVr74KdbN1ZLT1RDRXXpbkxoODLNRzmRQ&s=10"
+onclick="playSong('godari')">
+<br><b>Godari Gattu</b>
+</div>
+
+</div>
+
+<br>
+
+<center>
+<audio id="audioPlayer" controls style="width:60%; display:none;"></audio>
+</center>
+
+<script>
+function playSong(song){
+    let audio = document.getElementById("audioPlayer");
+    audio.style.display = "block";
+
+    if(song === "chuttamalle"){
+        audio.src = "Chuttamalle(KoshalWorld.Com).mp3";
+    }
+    else if(song === "chikiri"){
+        audio.src = "Peddi_-_Chikiri_Chikiri_(mp3.pm).mp3";
+    }
+    else if(song === "thassadiya"){
+        audio.src = "Thassadiya (From Maa Inti Bangaaram) - Masstamilan.MY.mp3";
+    }
+    else if(song === "gango"){
+        audio.src = "Gango Renuka Thalli.mp3";
+    }
+    else if(song === "godari"){
+        audio.src = "Godari Gattu.mp3";
+    }
+
+    audio.play();
+}
+</script>
+
+<hr>
+
+<!-- NEW SONGS -->
+<h2 id="newsongs">🎵 NEW SONGS</h2>
+
+<table width="100%">
+<tr align="center">
+
+<td>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSi8i00Bh9zyzAn0HzhfP7E9KlVtL_HdbDGl8bNGEAFA&s=10" width="150" height="150">
+<br><b>OG</b>
+</td>
+
+<td>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgYMRB_-oF4nQkup-m-w2rOY_AVwTVfZ_6dxRCUFvhjg&s=10" width="150" height="150">
+<br><b>Kingdom</b>
+</td>
+
+<td>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj8_rHJxJJXr6hDO_BnUvY4XO_aACWj_9D4OYKZw9FrQ&s=10" width="150" height="150">
+<br><b>Kannappa</b>
+</td>
+
+</tr>
+</table>
+
+<hr>
+
+<!-- PLAYLIST -->
+<h2 id="playlist">🎧 TOP PLAYLISTS</h2>
+
+<table border="1" cellpadding="10">
+<tr>
+<th>Playlist</th>
+<th>Songs</th>
+</tr>
+
+<tr>
+<td>Telugu Hits</td>
+<td>50+</td>
+</tr>
+
+<tr>
+<td>Love Songs</td>
+<td>35+</td>
+</tr>
+
+</table>
+
+<hr>
+
+<center>
+
+<h2 id="login">👤 LOGIN</h2>
+
+<form>
+<label>Username</label><br>
+<input type="text"><br><br>
+
+<label>Password</label><br>
+<input type="password"><br><br>
+
+<input type="submit" value="Login">
+<input type="reset" value="Clear">
+</form>
+
+</center>
+
+<hr>
+
+<center>
+<h3>🎶 Thank You for Visiting Music World 🎶</h3>
+</center>
+
+</body>
+</html>
